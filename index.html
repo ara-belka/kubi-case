@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Разработка интернет-магазина мебели KUBI 🛋️ — кейс CoffeeStudio
+    </title>
+    <meta
+      name="description"
+      content="Кейс разработки интернет-магазина мебели KUBI: редизайн, интеграция с 1С, автоматическое обновление каталога, загрузка фотографий по FTP и онлайн-оплата."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/kubi.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+
+    <main class="case__page kubi" id="content">
+      <section class="case__section">
+        <!-- ================= HEADER ================= -->
+        <header class="case__wrapper case__wrapper--header">
+          <div class="case__title">
+            <h1>
+              Разработка интернет-магазина мебели KUBI: редизайн и интеграция с
+              1С
+            </h1>
+            <!-- Служебные теги шаблона (услуга / домен / отрасль), в PDF отсутствуют -->
+            <div class="case__title--links">
+              <span class="link">Разработка сайта</span>
+              <span class="link">kubimebel.ru</span>
+              <span class="link">Мебельное производство</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- ================= АВТОР ================= -->
+        <div class="case-management">
+          <div class="case-management__left">
+            <!-- MEDIA-01: фото автора 44×44, круглое; инициалы — временная заглушка -->
+            <span
+              class="case-management__picture"
+              role="img"
+              aria-label="MEDIA-01: фото Анны Андреевой, 44×44"
+              title="MEDIA-01 · фото автора"
+              >АА</span
+            >
+            <div class="case-management__text">
+              <p>Анна Андреева</p>
+              <p><i>Менеджер ИТ-проектов CoffeeStudio</i></p>
+            </div>
+          </div>
+          <!-- TODO: подтвердить дату публикации (в PDF не указана) -->
+          <p class="case-management__date"><time datetime="2024">2024</time></p>
+        </div>
+
+        <!-- ================= ЛИД (под автором статьи) ================= -->
+        <section
+          class="case__wrapper case__wrapper--lead"
+          aria-label="Кратко о проекте"
+        >
+          <div class="case__lead">
+            <p>
+              Как обновить интернет-магазин мебельного производителя, сохранить
+              узнаваемость бренда и автоматизировать управление ассортиментом?
+            </p>
+            <p>
+              Рассказываем, как решили эту задачу в проекте KUBI: переработали
+              дизайн, настроили обмен данными с 1С, автоматизировали обновление
+              каталога и реализовали загрузку фотографий по FTP.
+            </p>
+          </div>
+        </section>
+
+        <!-- ================= СТАТИСТИКА (факты из PDF) ================= -->
+        <section class="case__wrapper" aria-label="Ключевые факты проекта">
+          <div class="stats" data-reveal-stagger>
+            <div class="stat" data-reveal="up">
+              <div class="stat__value">2017</div>
+              <div class="stat__label">год основания KUBI</div>
+            </div>
+            <div class="stat" data-reveal="up">
+              <div class="stat__value">≈30</div>
+              <div class="stat__label">серий мебели в каталоге</div>
+            </div>
+            <div class="stat" data-reveal="up">
+              <div class="stat__value">1С</div>
+              <div class="stat__label">единый источник товарных данных</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= ОБЛОЖКА (статичная, без карусели) ================= -->
+        <section class="case__wrapper" aria-label="Обложка проекта">
+          <div class="media-full" data-reveal="scale">
+            <!-- MEDIA-02: обложка — главный экран нового сайта -->
+            <figure
+              class="media-slot media-slot--wide"
+              role="img"
+              aria-label="Место для обложки: главный экран нового сайта KUBI"
+            >
+              <span class="media-slot__tag">Media-02 · Изображение</span>
+              <span class="media-slot__desc"
+                >Обложка: главный экран нового сайта KUBI (desktop-мокап)</span
+              >
+              <span class="media-slot__spec"
+                >1600×900 (16:9) · radius 32 · WebP/AVIF + PNG</span
+              >
+            </figure>
+          </div>
+        </section>
+
+        <!-- ================= О КЛИЕНТЕ ================= -->
+        <section class="case__wrapper" aria-labelledby="kubi-client-title">
+          <h2 id="kubi-client-title">
+            О клиенте: от семейной мастерской до мебельного бренда
+          </h2>
+          <div class="case__client-info" data-reveal-stagger>
+            <div class="case__client-info-logo" data-reveal="up">
+              <!-- MEDIA-03: логотип KUBI -->
+              <figure
+                class="media-slot media-slot--logo"
+                role="img"
+                aria-label="Место для логотипа KUBI"
+              >
+                <span class="media-slot__tag">Media-03 · Логотип</span>
+                <span class="media-slot__spec">360×120 · SVG / WebP</span>
+              </figure>
+            </div>
+            <div class="case__client-info-text" data-reveal="up">
+              <p>
+                KUBI появился в 2017 году как семейная мастерская, а сегодня это
+                полноценный мебельный бренд с собственным производством. В
+                каталоге около 30 серий — от компактных полок и тумб до столов,
+                шкафов и кроватей.
+              </p>
+              <p>
+                Лицо бренда — качественный визуальный контент. Для предметов
+                каталога KUBI проводит концептуальные фотосессии, уделяя особое
+                внимание деталям, материалам и тому, как мебель выглядит в
+                интерьере.
+              </p>
+              <p>
+                Продукция бренда востребована не только в Пскове, но и в других
+                регионах России. Поэтому интернет-магазин должен решать сразу
+                несколько задач: знакомить покупателей с ассортиментом,
+                передавать характер бренда и обеспечивать удобное оформление
+                заказа.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= ИСТОРИЯ СОТРУДНИЧЕСТВА ================= -->
+        <div class="bg-gray-full">
+          <section class="case__wrapper" aria-labelledby="kubi-history-title">
+            <h2 id="kubi-history-title" data-reveal="up">
+              История сотрудничества: почему интернет-магазину потребовалось
+              обновление
+            </h2>
+            <div class="text-stack" data-reveal="up">
+              <p>
+                Мы работаем с KUBI уже много лет. Предыдущий интернет-магазин
+                бренда тоже разрабатывали мы.
+              </p>
+              <p>
+                Он честно отслужил своё, но со временем перестал соответствовать
+                техническим потребностям бизнеса. Синхронизация с 1С была
+                неудобной, а наполнение каталога требовало ручной работы через
+                административную панель.
+              </p>
+              <p>
+                По мере развития ассортимента возникла необходимость в более
+                современном решении, которое позволило бы сократить количество
+                ручных операций.
+              </p>
+              <!-- TODO: ссылка на раздел разработки интернет-магазинов -->
+              <p>
+                Новый проект стал продолжением нашей работы по
+                <a href="#">разработке интернет-магазинов</a>, в которых
+                визуальная составляющая сочетается с автоматизацией внутренних
+                процессов бизнеса.
+              </p>
+            </div>
+            <div class="media-full" data-reveal="scale">
+              <!-- MEDIA-04: скриншот предыдущей версии -->
+              <figure
+                class="media-slot media-slot--wide"
+                role="img"
+                aria-label="Место для скриншота: предыдущая версия сайта KUBI"
+              >
+                <span class="media-slot__tag">Media-04 · Скриншот</span>
+                <span class="media-slot__desc"
+                  >Предыдущая версия интернет-магазина (до редизайна)</span
+                >
+                <span class="media-slot__spec"
+                  >1600×900 (16:9) · radius 32 · WebP + PNG ·
+                  loading="lazy"</span
+                >
+              </figure>
+            </div>
+          </section>
+        </div>
+
+        <!-- ================= ЗАДАЧИ (тёмный full-bleed) ================= -->
+        <section class="verf-task" aria-labelledby="kubi-task-title">
+          <div class="verf-task__picture" data-reveal="left">
+            <!-- MEDIA-17: визуал тёмного блока -->
+            <figure
+              class="media-slot media-slot--task"
+              role="img"
+              aria-label="Место для изображения: мебель KUBI или производство"
+            >
+              <span class="media-slot__tag">Media-17 · Изображение</span>
+              <span class="media-slot__desc"
+                >Мебель KUBI / производство (визуал тёмного блока)</span
+              >
+              <span class="media-slot__spec"
+                >960×850 · object-fit: cover · без скруглений</span
+              >
+            </figure>
+          </div>
+          <div class="verf-task__content">
+            <div class="verf-task__inner" data-reveal="up">
+              <h2 id="kubi-task-title">
+                Задачи разработки нового интернет-магазина мебели
+              </h2>
+              <div class="verf-task__text">
+                <p>
+                  Обновить старый сайт до его лучшей версии. «Вы когда-нибудь
+                  мечтали стать лучшей версией себя?» — это ровно про наш
+                  случай.
+                </p>
+                <p>
+                  Важно было не просто обновить внешний вид интернет-магазина, а
+                  пересмотреть его техническую составляющую.
+                </p>
+                <p>Перед командой стояли следующие задачи:</p>
+                <ul class="dash-list">
+                  <li>Сохранить узнаваемость мебельного бренда.</li>
+                  <li>Обновить дизайн и интерфейс интернет-магазина.</li>
+                  <li>Настроить автоматический обмен данными с 1С.</li>
+                  <li>
+                    Исключить необходимость ручного обновления товарного
+                    каталога через административную панель.
+                  </li>
+                  <li>Реализовать загрузку фотографий по FTP.</li>
+                  <li>
+                    Переработать карточки товаров и процесс оформления заказа.
+                  </li>
+                  <li>Подключить сервисы онлайн-оплаты.</li>
+                  <li>
+                    Сделать управление информационными страницами удобнее.
+                  </li>
+                </ul>
+                <p>
+                  Визуально сайт должен был сохранить преемственность с
+                  предыдущей версией, но технически стать современным
+                  инструментом электронной торговли.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= ОСОБЕННОСТИ ПРОЕКТА ================= -->
+        <section class="case__wrapper" aria-labelledby="kubi-conditions-title">
+          <h2 id="kubi-conditions-title" data-reveal="up">
+            Особенности проекта и условия разработки
+          </h2>
+          <div class="cards cards--3" data-reveal-stagger>
+            <article class="card" data-reveal="up">
+              <h3>Управление ассортиментом на стороне 1С</h3>
+              <div class="card__text">
+                <p>
+                  Систему 1С обслуживает разработчик клиента. Интернет-магазин
+                  выступает витриной, которая отображает полученные из учётной
+                  системы данные.
+                </p>
+                <p>
+                  Поэтому корректность работы каталога напрямую зависит от
+                  структуры и качества данных в 1С.
+                </p>
+                <p>
+                  При разработке было важно организовать взаимодействие между
+                  двумя системами таким образом, чтобы сотрудникам не
+                  приходилось повторно вносить одни и те же сведения.
+                </p>
+              </div>
+            </article>
+            <article class="card" data-reveal="up">
+              <h3>Контент — главный герой</h3>
+              <div class="card__text">
+                <p>
+                  У KUBI очень качественный визуальный контент, поэтому дизайн
+                  должен был не заглушать его, а раскрывать.
+                </p>
+                <p>
+                  Именно это определило подход к разработке интерфейса:
+                  сдержанная графика, свободное пространство, крупные фотографии
+                  и внимание к деталям.
+                </p>
+              </div>
+            </article>
+            <article class="card" data-reveal="up">
+              <h3>Взаимодействие нескольких команд</h3>
+              <div class="card__text">
+                <p>
+                  В проекте участвовали специалисты CoffeeStudio, команда
+                  клиента и разработчик 1С.
+                </p>
+                <p>
+                  После согласования дизайна потребовалось подготовить учётную
+                  систему к работе с новым интернет-магазином. Этот этап занял
+                  значительное время, но был необходим для корректной
+                  автоматизации каталога.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= ЧТО РЕАЛИЗОВАЛИ ================= -->
+        <section class="case__wrapper" aria-labelledby="kubi-done-title">
+          <h2 id="kubi-done-title" data-reveal="up">
+            Что мы реализовали в новом интернет-магазине
+          </h2>
+
+          <div class="subblock">
+            <h3>Разработка функционала электронной торговли</h3>
+            <div class="text-stack text-stack--wide">
+              <p>
+                Мы разработали интернет-магазин целиком: от главной страницы до
+                оформления заказа.
+              </p>
+              <p>В рамках проекта реализованы:</p>
+            </div>
+            <ul class="dash-list dash-list--2col">
+              <li>Главная страница.</li>
+              <li>Каталог мебели.</li>
+              <li>Карточки товаров.</li>
+              <li>Корзина покупателя.</li>
+              <li>Раздел избранного.</li>
+              <li>Личный кабинет.</li>
+              <li>Регистрация и авторизация.</li>
+              <li>Оформление заказа.</li>
+              <li>Онлайн-оплата.</li>
+              <li>Информационные страницы и блог.</li>
+            </ul>
+            <div class="media-grid" data-reveal-stagger>
+              <!-- MEDIA-05 -->
+              <figure
+                class="media-slot media-slot--half"
+                data-reveal="scale"
+                role="img"
+                aria-label="Место для скриншота: каталог мебели"
+              >
+                <span class="media-slot__tag">Media-05 · Скриншот</span>
+                <span class="media-slot__desc">Каталог мебели</span>
+                <span class="media-slot__spec"
+                  >784×588 (4:3) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+              <!-- MEDIA-06 -->
+              <figure
+                class="media-slot media-slot--half"
+                data-reveal="scale"
+                role="img"
+                aria-label="Место для скриншота: карточка товара"
+              >
+                <span class="media-slot__tag">Media-06 · Скриншот</span>
+                <span class="media-slot__desc"
+                  >Карточка товара с вариациями</span
+                >
+                <span class="media-slot__spec"
+                  >784×588 (4:3) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+            </div>
+            <div class="text-stack text-stack--wide">
+              <p>
+                Отдельное внимание уделили пользовательскому сценарию покупки:
+                знакомству с ассортиментом, выбору товара, работе с корзиной и
+                оформлению заказа.
+              </p>
+              <p>
+                Для мебельного производителя сайт — это не просто каталог
+                продукции, а полноценный канал взаимодействия с покупателями.
+              </p>
+              <p>
+                При разработке интернет-магазинов для производственных компаний
+                важно учитывать не только внешний вид витрины, но и особенности
+                управления ассортиментом, товарными вариациями и учётными
+                данными.
+              </p>
+            </div>
+            <div class="media-grid" data-reveal-stagger>
+              <!-- MEDIA-07 -->
+              <figure
+                class="media-slot media-slot--half"
+                data-reveal="scale"
+                role="img"
+                aria-label="Место для скриншота: корзина покупателя"
+              >
+                <span class="media-slot__tag">Media-07 · Скриншот</span>
+                <span class="media-slot__desc">Корзина покупателя</span>
+                <span class="media-slot__spec"
+                  >784×588 (4:3) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+              <!-- MEDIA-08 -->
+              <figure
+                class="media-slot media-slot--half"
+                data-reveal="scale"
+                role="img"
+                aria-label="Место для скриншота: оформление заказа"
+              >
+                <span class="media-slot__tag">Media-08 · Скриншот</span>
+                <span class="media-slot__desc">Оформление заказа</span>
+                <span class="media-slot__spec"
+                  >784×588 (4:3) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+            </div>
+          </div>
+
+          <div class="subblock">
+            <h3>Интеграция интернет-магазина с 1С</h3>
+            <div class="text-stack text-stack--wide">
+              <p>
+                Одним из ключевых этапов проекта стала настройка автоматического
+                обмена данными между интернет-магазином и учётной системой
+                клиента.
+              </p>
+              <p>
+                Теперь управление ассортиментом сосредоточено в 1С. В ней
+                хранятся:
+              </p>
+            </div>
+            <ul class="dash-list">
+              <li>Модели мебели.</li>
+              <li>Товарные вариации.</li>
+              <li>Цены.</li>
+              <li>Описания.</li>
+              <li>Документы.</li>
+            </ul>
+            <div class="text-stack text-stack--wide">
+              <p>
+                При изменении данных в учётной системе соответствующая
+                информация передаётся на сайт.
+              </p>
+              <p>
+                Это позволяет отказаться от дублирования операций: сотрудникам
+                больше не нужно отдельно обновлять сведения о товарах через
+                административную панель интернет-магазина.
+              </p>
+              <p>
+                Такой подход особенно актуален для производителей с большим
+                количеством моделей и вариаций продукции.
+              </p>
+              <!-- TODO: ссылка на раздел интеграции сайта с 1С -->
+              <p>
+                Подробнее о возможностях автоматизации можно узнать в разделе
+                <a href="#">интеграции сайта с 1С</a>.
+              </p>
+            </div>
+            <div class="media-full" data-reveal="scale">
+              <!-- MEDIA-09 -->
+              <figure
+                class="media-slot media-slot--wide"
+                role="img"
+                aria-label="Место для схемы: обмен данными между 1С и сайтом"
+              >
+                <span class="media-slot__tag"
+                  >Media-09 · Схема / инфографика</span
+                >
+                <span class="media-slot__desc"
+                  >Автоматический обмен данными: 1С → сайт</span
+                >
+                <span class="media-slot__spec"
+                  >1600×900 (16:9) · radius 32 · WebP/SVG + PNG</span
+                >
+              </figure>
+            </div>
+          </div>
+
+          <div class="subblock">
+            <h3>Автоматизация загрузки фотографий по FTP</h3>
+            <div class="text-stack text-stack--wide">
+              <p>
+                Для мебельного бренда фотографии — один из важнейших элементов
+                товарного каталога.
+              </p>
+              <p>
+                Ручная загрузка изображений через административную панель
+                требовала дополнительных действий. Поэтому в новой версии
+                интернет-магазина мы реализовали загрузку фотографий по FTP.
+              </p>
+              <p>
+                Работу с изображениями отделили от ручного наполнения карточек
+                товаров.
+              </p>
+              <p>
+                Это позволило упростить обновление визуального контента и
+                организацию работы с каталогом.
+              </p>
+            </div>
+            <div class="media-full" data-reveal="scale">
+              <!-- MEDIA-10 -->
+              <figure
+                class="media-slot media-slot--wide"
+                role="img"
+                aria-label="Место для изображения: загрузка фотографий по FTP"
+              >
+                <span class="media-slot__tag">Media-10 · Скриншот / схема</span>
+                <span class="media-slot__desc"
+                  >Загрузка фотографий по FTP: процесс или экран админки</span
+                >
+                <span class="media-slot__spec"
+                  >1600×900 (16:9) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+            </div>
+          </div>
+
+          <div class="subblock">
+            <h3>Подключение онлайн-оплаты</h3>
+            <div class="text-stack text-stack--wide">
+              <p>
+                К процессу оформления заказа подключили три платёжных сервиса:
+              </p>
+            </div>
+            <ul class="dash-list">
+              <li>ЮKassa.</li>
+              <li>PayKeeper.</li>
+              <li>«Долями».</li>
+            </ul>
+            <div class="text-stack text-stack--wide">
+              <p>
+                При реализации платёжного функционала было важно обеспечить
+                понятный сценарий оформления заказа и перехода к оплате.
+              </p>
+              <p>
+                Покупатель получает возможность выбрать подходящий способ
+                оплаты, не выходя за рамки предусмотренного пользовательского
+                сценария интернет-магазина.
+              </p>
+            </div>
+            <div class="media-full" data-reveal="scale">
+              <!-- MEDIA-11 -->
+              <figure
+                class="media-slot media-slot--wide"
+                role="img"
+                aria-label="Место для скриншота: выбор способа оплаты"
+              >
+                <span class="media-slot__tag">Media-11 · Скриншот</span>
+                <span class="media-slot__desc"
+                  >Выбор способа оплаты: ЮKassa, PayKeeper, «Долями»</span
+                >
+                <span class="media-slot__spec"
+                  >1600×900 (16:9) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= РЕДИЗАЙН ================= -->
+        <section class="case__wrapper" aria-labelledby="kubi-redesign-title">
+          <h2 id="kubi-redesign-title" data-reveal="up">
+            Редизайн интернет-магазина мебели: когда контент важнее оформления
+          </h2>
+          <div class="text-stack" data-reveal="up">
+            <p>Редизайн сайта KUBI был не революционным, а эволюционным.</p>
+            <p>
+              Интернет-магазин стал современнее, в нём появилось больше
+              свободного пространства. Но главное — в макетах предусмотрено
+              достаточно места для контента клиента.
+            </p>
+            <p>
+              Это осознанное решение: визуал у KUBI настолько сильный, что
+              говорит сам за себя.
+            </p>
+          </div>
+
+          <div class="media-full" data-reveal="scale">
+            <!-- MEDIA-12: видео-обзор (poster + mp4/webm, preload="none") -->
+            <figure
+              class="media-slot media-slot--wide"
+              role="img"
+              aria-label="Место для видео: обзор нового сайта KUBI"
+            >
+              <span class="play-btn" aria-hidden="true"></span>
+              <span class="media-slot__tag">Media-12 · Видео</span>
+              <span class="media-slot__desc"
+                >Видео-обзор нового сайта KUBI</span
+              >
+              <span class="media-slot__spec"
+                >16:9 · radius 32 · poster WebP + MP4/WebM ·
+                preload="none"</span
+              >
+            </figure>
+          </div>
+
+          <div class="subblock">
+            <h3>Минимализм как основа дизайна</h3>
+            <div class="text-stack text-stack--wide">
+              <p>
+                Без фотографий дизайн выглядит сдержанно: минимализм, спокойные
+                оттенки и отсутствие избыточных графических элементов.
+              </p>
+              <p>
+                Вся выразительность интернет-магазина построена на фотографиях
+                мебели, интерьерных композициях и видеоматериалах.
+              </p>
+              <p>
+                В результате страницы воспринимаются как фотогалерея, а не как
+                типовой мебельный каталог. Дизайн не спорит с контентом, а
+                работает на него.
+              </p>
+            </div>
+            <div class="media-grid" data-reveal-stagger>
+              <!-- MEDIA-13 -->
+              <figure
+                class="media-slot media-slot--half"
+                data-reveal="scale"
+                role="img"
+                aria-label="Место для изображения: интерьерная композиция KUBI"
+              >
+                <span class="media-slot__tag">Media-13 · Изображение</span>
+                <span class="media-slot__desc"
+                  >Интерьерная композиция / мокап страницы</span
+                >
+                <span class="media-slot__spec"
+                  >784×588 (4:3) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+              <!-- MEDIA-14 -->
+              <figure
+                class="media-slot media-slot--half"
+                data-reveal="scale"
+                role="img"
+                aria-label="Место для изображения: крупная фотография мебели KUBI"
+              >
+                <span class="media-slot__tag">Media-14 · Изображение</span>
+                <span class="media-slot__desc"
+                  >Крупная фотография мебели / детали материалов</span
+                >
+                <span class="media-slot__spec"
+                  >784×588 (4:3) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+            </div>
+          </div>
+
+          <div class="subblock">
+            <h3>Сохранение узнаваемости бренда</h3>
+            <div class="text-stack text-stack--wide">
+              <p>
+                При редизайне не всегда необходимо полностью менять визуальную
+                концепцию сайта.
+              </p>
+              <p>
+                В случае KUBI было важно сохранить характер бренда, обновив
+                интерфейс и адаптировав его к новым функциональным возможностям
+                интернет-магазина.
+              </p>
+              <!-- TODO: ссылка на раздел разработки сайтов для бизнеса -->
+              <p>
+                При работе над <a href="#">разработкой сайтов для бизнеса</a> мы
+                учитываем уже сформированные ожидания аудитории и особенности
+                визуальной коммуникации компании.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= ТРУДНОСТИ ================= -->
+        <div class="bg-gray-full">
+          <section
+            class="case__wrapper"
+            aria-labelledby="kubi-challenges-title"
+          >
+            <h2 id="kubi-challenges-title" data-reveal="up">
+              С какими трудностями столкнулись при разработке
+            </h2>
+            <div class="cards cards--2" data-reveal-stagger>
+              <article class="card" data-reveal="up">
+                <h3>Изменение формата обмена данными с 1С</h3>
+                <div class="card__text">
+                  <p>
+                    Самым продолжительным этапом стала подготовка учётной
+                    системы.
+                  </p>
+                  <p>
+                    У KUBI свой разработчик 1С, поэтому клиенту потребовалось
+                    время для подготовки данных и организации их передачи на
+                    сайт.
+                  </p>
+                  <p>
+                    Кроме того, в процессе разработки несколько раз менялся
+                    формат ответа 1С.
+                  </p>
+                  <p>
+                    В таких ситуациях быстрее и рациональнее было адаптировать
+                    код на стороне интернет-магазина под новый формат, чем
+                    ожидать дополнительных изменений со стороны разработчика
+                    учётной системы.
+                  </p>
+                  <p>
+                    Это позволило продолжить работу над проектом с учётом
+                    возникающих технических изменений.
+                  </p>
+                  <p>
+                    Похожую задачу взаимодействия товарного каталога с учётной
+                    системой мы решали и в другом проекте — при
+                    <a href="https://coffeestudio.ru/portfolio/admiral/"
+                      >разработке сайта поставщика стройматериалов «Адмирал»</a
+                    >.
+                  </p>
+                </div>
+              </article>
+              <article class="card" data-reveal="up">
+                <h3>Высокие требования к визуальной составляющей</h3>
+                <div class="card__text">
+                  <p>Отдельная история — качество визуала.</p>
+                  <p>
+                    Планка у бренда высокая, поэтому и разработка дизайна, и его
+                    перенос на фронтенд требовали особого внимания к деталям.
+                  </p>
+                  <p>«Примерно так» здесь не работало.</p>
+                  <p>
+                    Было важно сохранить композицию, пропорции, отступы и
+                    визуальную логику согласованных макетов непосредственно в
+                    интерфейсе интернет-магазина.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="media-full" data-reveal="scale">
+              <!-- MEDIA-15 -->
+              <figure
+                class="media-slot media-slot--wide"
+                role="img"
+                aria-label="Место для изображения: сравнение макета и готового интерфейса"
+              >
+                <span class="media-slot__tag">Media-15 · Изображение</span>
+                <span class="media-slot__desc"
+                  >Макет ↔ реализация: точность переноса дизайна во
+                  фронтенд</span
+                >
+                <span class="media-slot__spec"
+                  >1600×900 (16:9) · radius 32 · WebP + PNG</span
+                >
+              </figure>
+            </div>
+          </section>
+        </div>
+
+        <!-- ================= РЕЗУЛЬТАТЫ ================= -->
+        <section class="case__wrapper" aria-labelledby="kubi-results-title">
+          <h2 id="kubi-results-title" data-reveal="up">
+            Результаты разработки интернет-магазина KUBI
+          </h2>
+          <div class="text-stack" data-reveal="up">
+            <p>
+              В результате мебельный бренд получил обновлённый интернет-магазин
+              с автоматизированным управлением товарным каталогом и современным
+              покупательским интерфейсом.
+            </p>
+          </div>
+
+          <div class="results-grid">
+            <div data-reveal="left">
+              <!-- MEDIA-16: слайдер до/после; drag-JS подключается при наполнении -->
+              <figure
+                class="media-slot media-slot--ba"
+                role="img"
+                aria-label="Место для слайдера сравнения: старый и новый сайт"
+              >
+                <span class="media-slot__tag"
+                  >Media-16 · Слайдер «до / после»</span
+                >
+                <span class="media-slot__desc"
+                  >Старый и новый главный экран (case__before-after)</span
+                >
+                <span class="media-slot__spec"
+                  >2 изображения 768×672 · radius 32 · ручка 3px + knob
+                  94px</span
+                >
+                <span class="case__before-after--handle" aria-hidden="true">
+                  <span class="case__before-after--arrows">‹ ›</span>
+                </span>
+              </figure>
+            </div>
+            <div class="case__table-card" data-reveal="right">
+              <table
+                class="case__table"
+                aria-label="До обновления и после обновления"
+              >
+                <thead>
+                  <tr>
+                    <th scope="col">До обновления</th>
+                    <th scope="col">После обновления</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="До обновления">
+                      Неудобная синхронизация с 1С
+                    </td>
+                    <td data-label="После обновления">
+                      Автоматический обмен данными
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="До обновления">
+                      Ручное наполнение каталога
+                    </td>
+                    <td data-label="После обновления">
+                      Обновление товарных данных из 1С
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="До обновления">
+                      Загрузка фото через административную панель
+                    </td>
+                    <td data-label="После обновления">
+                      Загрузка фотографий по FTP
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="До обновления">Устаревший интерфейс</td>
+                    <td data-label="После обновления">
+                      Обновлённый дизайн с сохранением стиля бренда
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="До обновления">
+                      Менее удобное управление страницами
+                    </td>
+                    <td data-label="После обновления">
+                      Обновлённый редактор информационного контента
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="text-stack" data-reveal="up">
+            <p>
+              Управление ассортиментом сосредоточено в учётной системе.
+              Сотрудникам не требуется повторно переносить товарные сведения в
+              административную панель интернет-магазина.
+            </p>
+            <p>
+              Визуально сайт стал чище и современнее. Фотосессии и
+              видеоматериалы KUBI получили пространство, которое позволяет
+              раскрыть особенности продукции и характер мебельного бренда.
+            </p>
+            <p>
+              Результат проекта можно посмотреть на действующем сайте
+              <a href="https://kubimebel.ru/" target="_blank" rel="noopener"
+                >kubimebel.ru</a
+              >.
+            </p>
+          </div>
+        </section>
+
+        <!-- ================= ИТОГИ ================= -->
+        <div class="bg-gray-full">
+          <section
+            class="case__wrapper"
+            aria-labelledby="kubi-conclusions-title"
+          >
+            <h2 id="kubi-conclusions-title" data-reveal="up">Итоги проекта</h2>
+            <div class="conclusions-grid" data-reveal-stagger>
+              <div class="text-stack text-stack--wide" data-reveal="up">
+                <p>
+                  Этот проект показал: не всегда стоит начинать с чистого листа.
+                  Иногда правильнее сохранить то, что уже работает и узнаваемо,
+                  а обновить именно то, что устарело.
+                </p>
+                <p>
+                  С KUBI мы так и поступили — разработали интернет-магазин,
+                  который не потерял лицо бренда, но получил современную
+                  техническую основу.
+                </p>
+              </div>
+              <div class="text-stack text-stack--wide" data-reveal="up">
+                <p>
+                  Второй урок — про партнёрство. Когда в проекте участвуют
+                  несколько команд, многое зависит от готовности специалистов
+                  взаимодействовать и совместно решать возникающие задачи.
+                </p>
+                <p>
+                  И третий — про бережное отношение к контенту. Когда визуал у
+                  бренда сильный, лучшее, что может сделать сайт, — помочь ему
+                  раскрыться.
+                </p>
+              </div>
+            </div>
+            <p class="punch" data-reveal="up">
+              Минимализм здесь — не экономия, а уважение к контенту.
+            </p>
+          </section>
+        </div>
+
+        <!-- ================= ФИНАЛЬНЫЙ CTA + ФОРМА ================= -->
+        <section class="cta" aria-labelledby="kubi-cta-final-title">
+          <div class="cta__inner">
+            <div class="cta-panel cta-panel--split" data-reveal="scale">
+              <div class="cta__copy">
+                <h2 id="kubi-cta-final-title">
+                  Разрабатываем интернет-магазины для производителей и торговых
+                  компаний
+                </h2>
+                <div class="cta__text">
+                  <p>
+                    Если ваш сайт перестал соответствовать потребностям бизнеса,
+                    требует постоянного ручного обновления или ограничивает
+                    развитие онлайн-продаж, необязательно отказываться от всего,
+                    что уже создано.
+                  </p>
+                  <p>
+                    В CoffeeStudio мы разрабатываем новые интернет-магазины и
+                    модернизируем действующие проекты с учётом внутренних
+                    процессов компании.
+                  </p>
+                  <p>
+                    Создаём индивидуальный дизайн, интегрируем сайты с 1С,
+                    автоматизируем управление каталогами и подключаем внешние
+                    сервисы.
+                  </p>
+                  <p>
+                    Расскажите нам о своём проекте. Определим, что стоит
+                    сохранить, какие процессы необходимо автоматизировать и
+                    каким должен стать ваш новый интернет-магазин.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Форма — служебный блок шаблона; поля и микротексты не из PDF.
+               TODO: подключить action к /feedback/extended/handle/ как на сайте -->
+              <div class="form-card" id="kubi-form">
+                <div class="form-card__head">
+                  <p class="form-card__title">Заявка на проект</p>
+                  <p class="form-card__note">Обычно отвечаем в рабочее время</p>
+                </div>
+                <form
+                  class="form"
+                  action="#"
+                  method="post"
+                  novalidate
+                  aria-label="Заявка на проект"
+                >
+                  <div class="field">
+                    <label class="field__label" for="f-name"
+                      >Как к вам обращаться
+                      <span class="req" aria-hidden="true">*</span></label
+                    >
+                    <input
+                      class="field__input"
+                      type="text"
+                      id="f-name"
+                      name="name"
+                      maxlength="255"
+                      required
+                      autocomplete="name"
+                      placeholder="Ваше имя"
+                      aria-describedby="e-name"
+                    />
+                    <p class="field__error" id="e-name" hidden>
+                      Укажите имя — минимум 2 символа.
+                    </p>
+                  </div>
+                  <div class="field">
+                    <label class="field__label" for="f-phone"
+                      >Телефон
+                      <span class="req" aria-hidden="true">*</span></label
+                    >
+                    <input
+                      class="field__input"
+                      type="tel"
+                      id="f-phone"
+                      name="phone"
+                      maxlength="50"
+                      required
+                      autocomplete="tel"
+                      inputmode="tel"
+                      placeholder="+7 (___) ___-__-__"
+                      aria-describedby="e-phone"
+                    />
+                    <p class="field__error" id="e-phone" hidden>
+                      Укажите телефон — минимум 10 цифр.
+                    </p>
+                  </div>
+                  <div class="field">
+                    <label class="field__label" for="f-email"
+                      >Электронная почта</label
+                    >
+                    <input
+                      class="field__input"
+                      type="email"
+                      id="f-email"
+                      name="email"
+                      maxlength="50"
+                      autocomplete="email"
+                      inputmode="email"
+                      placeholder="name@company.ru"
+                      aria-describedby="e-email"
+                    />
+                    <p class="field__error" id="e-email" hidden>
+                      Проверьте адрес: например, name@company.ru.
+                    </p>
+                  </div>
+                  <div class="field">
+                    <label class="field__label" for="f-message"
+                      >Коротко о задаче</label
+                    >
+                    <textarea
+                      class="field__textarea"
+                      id="f-message"
+                      name="message"
+                      placeholder="Что хотите изменить в интернет-магазине"
+                    ></textarea>
+                  </div>
+                  <div class="field">
+                    <label class="check">
+                      <input
+                        type="checkbox"
+                        id="f-privacy"
+                        name="privacy_policy"
+                        required
+                        aria-describedby="e-privacy"
+                      />
+                      <span class="check__box" aria-hidden="true"></span>
+                      <span class="check__text"
+                        >Согласен(на) на обработку персональных данных в
+                        соответствии с
+                        <a
+                          href="/politika-konfidencialnosti/"
+                          target="_blank"
+                          rel="noopener"
+                          >политикой конфиденциальности</a
+                        >.</span
+                      >
+                    </label>
+                    <p class="field__error" id="e-privacy" hidden>
+                      Нужно согласие на обработку данных.
+                    </p>
+                  </div>
+                  <button class="btn-submit" type="submit">
+                    Обсудить проект с CoffeeStudio
+                  </button>
+                  <p class="form__footnote">
+                    <span class="req" aria-hidden="true">*</span> Обязательные
+                    поля
+                  </p>
+                </form>
+                <div class="form-success" role="status" tabindex="-1" hidden>
+                  <p class="form-success__title">Спасибо! Заявка отправлена.</p>
+                  <p>Обычно отвечаем в рабочее время.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Футер — служебный блок шаблона -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <p class="footer__brand">CS × KUBI</p>
+        <a href="mailto:web@coffeestudio.ru">web@coffeestudio.ru</a>
+        <p class="footer__cities">Псков · Москва · Санкт-Петербург</p>
+      </div>
+    </footer>
+  </body>
+</html>
